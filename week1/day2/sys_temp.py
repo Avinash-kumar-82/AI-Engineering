@@ -17,26 +17,13 @@ client = Groq(api_key=groq_api_key)
 # Model
 model = "openai/gpt-oss-20b"
 
-# User prompt
-prompt = "I love you baby!"
 
-# Messages
-# messages = [
-#     {
-#         "role": "system",
-#         "content": "You are my strict Office colleague who is also my manager."
-#     },
-#     {
-#         "role": "user",
-#         "content": prompt
-#     }
-# ]
-
+    
 messages = [
-    {
-        "role": "system",
-        "content": "You are brand manager who suggests name for my food company.name should be in one word. suggest only one"
-    },
+    # {
+    #     "role": "system",
+    #     "content": "You are brand manager who suggests name for my food company.name should be in one word. suggest only one"
+    # },
     {
         "role": "user",
         "content": "Suggest a name for my food company"
